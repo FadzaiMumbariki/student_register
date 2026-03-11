@@ -1,0 +1,7 @@
+students =["Primrose","Diana","Pelagia","Cecilia","Simphiwe","Maqhawe"]
+user_name = input("What  your name")
+if user_name in students:
+    position = students.index(user_name)
+    print(f"Hello {user_name}! You are number{position} in the list.")
+else :
+    print(f"Sorry,{user_name} is not in the list.")
